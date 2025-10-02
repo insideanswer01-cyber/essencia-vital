@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Essência Vital - Primeiros Socorros</title>
+  <style>
+    body {
+      font-family: 'Lato', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+      color: #2B2D42;
+    }
+    header {
+      background-color: #E63946;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.2rem;
+    }
+    header p {
+      margin: 5px 0 0;
+      font-style: italic;
+    }
+    nav {
+      display: flex;
+      justify-content: space-around;
+      background-color: #2B2D42;
+      flex-wrap: wrap;
+    }
+    nav a {
+      color: white;
+      padding: 14px 20px;
+      text-decoration: none;
+      display: block;
+      font-size: 1rem;
+    }
+    nav a:hover {
+      background-color: #E63946;
+    }
+    .container {
+      width: 95%;
+      max-width: 850px;
+      margin: 20px auto;
+    }
+    .card {
+      background: white;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    .card h2 {
+      color: #E63946;
+      font-size: 1.4rem;
+    }
+    .card p {
+      font-size: 1rem;
+      line-height: 1.6;
+    }
+    footer {
+      background-color: #2B2D42;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 30px;
+      font-size: 0.9rem;
+    }
+
+    /* Estilo específico para tablets */
+    @media (min-width: 600px) and (max-width: 1024px) {
+      header h1 {
+        font-size: 2.6rem;
+      }
+      nav a {
+        font-size: 1.1rem;
+        padding: 16px 24px;
+      }
+      .container {
+        width: 90%;
+      }
+      .card {
+        padding: 25px;
+      }
+      .card h2 {
+        font-size: 1.6rem;
+      }
+      .card p {
+        font-size: 1.1rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Essência Vital</h1>
+    <p>Informação que salva vidas</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Início</a>
+    <a href="#artigos">Artigos</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <div class="container" id="inicio">
+    <div class="card">
+      <h2>Bem-vindo ao Essência Vital</h2>
+      <p>Nosso objetivo é compartilhar informações confiáveis e acessíveis sobre primeiros socorros. Aqui você encontra orientações que podem salvar vidas em situações de emergência.</p>
+    </div>
+
+    <div id="artigos">
+      <div class="card">
+        <h2>Engasgo: Como agir rapidamente</h2>
+        <p>Aprenda a identificar sinais de engasgo e como aplicar a Manobra de Heimlich em adultos e crianças. Descubra também o que <strong>não fazer</strong> e quando acionar o SAMU (192).</p>
+      </div>
+
+      <div class="card">
+        <h2>Afogamento: Primeiros passos de socorro</h2>
+        <p>Saiba como reconhecer sinais de afogamento, retirar a vítima da água com segurança, iniciar RCP e chamar o resgate imediatamente.</p>
+      </div>
+
+      <div class="card">
+        <h2>Síncope (Desmaio)</h2>
+        <p>Descubra o que é a síncope, principais causas e como agir: posicionamento seguro, afrouxar roupas e elevar as pernas. Saiba quando procurar atendimento médico.</p>
+      </div>
+
+      <div class="card">
+        <h2>Acidente de carro/moto</h2>
+        <p>Entenda a importância de garantir a segurança do local antes de socorrer. Saiba como checar consciência e respiração e por que nunca retirar o capacete de um motociclista.</p>
+      </div>
+
+      <div class="card">
+        <h2>Incêndio</h2>
+        <p>Aprenda como ajudar vítimas de intoxicação por fumaça, evacuar com segurança e prestar cuidados em casos de queimaduras leves ou graves.</p>
+      </div>
+
+      <div class="card">
+        <h2>Alergia a medicamentos</h2>
+        <p>Identifique sintomas comuns de alergias, como urticária e falta de ar, saiba sobre o uso de adrenalina (se disponível) e a importância de chamar ajuda médica urgente.</p>
+      </div>
+
+      <div class="card">
+        <h2>Picadas de insetos</h2>
+        <p>Diferencie reações leves de graves. Descubra como tratar localmente com compressa fria e como identificar sinais de anafilaxia.</p>
+      </div>
+
+      <div class="card">
+        <h2>Convulsão</h2>
+        <p>Veja como proteger a vítima durante a crise, o que <strong>não</strong> fazer (não segurar, não colocar objetos na boca) e quando chamar o SAMU.</p>
+      </div>
+
+      <div class="card">
+        <h2>Hemorragia</h2>
+        <p>Entenda a diferença entre hemorragia interna e externa. Aprenda técnicas de compressão e quando usar torniquete em situações graves.</p>
+      </div>
+
+      <div class="card">
+        <h2>Queimaduras</h2>
+        <p>Saiba classificar queimaduras (1º, 2º e 3º grau), os cuidados adequados para cada tipo e quais práticas evitar, como usar pasta de dente ou manteiga.</p>
+      </div>
+    </div>
+
+    <div class="card" id="sobre">
+      <h2>Sobre</h2>
+      <p>O <strong>Essência Vital</strong> nasceu com a missão de democratizar o acesso a informações de primeiros socorros. Nosso objetivo é que todos, especialmente os jovens, saibam como agir em situações de emergência.</p>
+    </div>
+
+    <div class="card" id="contato">
+      <h2>Contato</h2>
+      <p>Tem dúvidas ou sugestões? Entre em contato pelo e-mail: <a href="mailto:contato@essenciavital.com">contato@essenciavital.com</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Essência Vital - Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
